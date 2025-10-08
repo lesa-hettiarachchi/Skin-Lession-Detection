@@ -1,0 +1,28 @@
+{
+  "os": "Linux-6.1.123+-x86_64-with-glibc2.35",
+  "python": "CPython 3.11.12",
+  "startedAt": "2025-05-06T05:20:26.599898Z",
+  "program": "Assignment.ipynb",
+  "codePath": "Assignment.ipynb",
+  "email": "lesandulinal@gmail.com",
+  "root": "/content/drive/MyDrive/Deep Learning/CSE3001 Assignment",
+  "host": "438a514fd896",
+  "executable": "/usr/bin/python3",
+  "codePathLocal": "Assignment.ipynb",
+  "colab": "https://colab.research.google.com/notebook#fileId=1ShtvETeLW6QJha8aXiMzsUw6l-LqIiDD",
+  "cpu_count": 1,
+  "cpu_count_logical": 2,
+  "disk": {
+    "/": {
+      "total": "115658190848",
+      "used": "46213660672"
+    }
+  },
+  "memory": {
+    "total": "13608361984"
+  },
+  "cpu": {
+    "count": 1,
+    "countLogical": 2
+  }
+}

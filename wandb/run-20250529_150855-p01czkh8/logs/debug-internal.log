@@ -1,0 +1,16 @@
+{"time":"2025-05-29T15:08:55.780677509Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250529_150855-p01czkh8/logs/debug-core.log"}
+{"time":"2025-05-29T15:08:56.161783864Z","level":"INFO","msg":"created new stream","id":"p01czkh8"}
+{"time":"2025-05-29T15:08:56.162548082Z","level":"INFO","msg":"stream: started","id":"p01czkh8"}
+{"time":"2025-05-29T15:08:56.162556097Z","level":"INFO","msg":"handler: started","stream_id":"p01czkh8"}
+{"time":"2025-05-29T15:08:56.162594272Z","level":"INFO","msg":"sender: started","stream_id":"p01czkh8"}
+{"time":"2025-05-29T15:08:56.162635566Z","level":"INFO","msg":"writer: Do: started","stream_id":"p01czkh8"}
+{"time":"2025-05-29T15:08:58.977172652Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-29T15:08:59.528670665Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-29T15:08:59.529334234Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-29T15:09:00.514846793Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading requirements.txt","runtime_seconds":0.720159239,"progress":"12.3KB/12.3KB"},{"desc":"uploading output.log","runtime_seconds":0.169557465},{"desc":"uploading wandb-summary.json","runtime_seconds":0.169541645,"progress":"24B/24B"}],"total_operations":3}}
+{"time":"2025-05-29T15:09:01.689305724Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-05-29T15:09:01.988626681Z","level":"INFO","msg":"stream: closing","id":"p01czkh8"}
+{"time":"2025-05-29T15:09:01.989072529Z","level":"INFO","msg":"handler: closed","stream_id":"p01czkh8"}
+{"time":"2025-05-29T15:09:01.98909314Z","level":"INFO","msg":"writer: Close: closed","stream_id":"p01czkh8"}
+{"time":"2025-05-29T15:09:01.989185642Z","level":"INFO","msg":"sender: closed","stream_id":"p01czkh8"}
+{"time":"2025-05-29T15:09:01.990960563Z","level":"INFO","msg":"stream: closed","id":"p01czkh8"}

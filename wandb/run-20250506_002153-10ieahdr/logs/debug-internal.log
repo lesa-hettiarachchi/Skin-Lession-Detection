@@ -1,0 +1,7 @@
+{"time":"2025-05-06T00:21:53.514754088Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250506_002153-10ieahdr/logs/debug-core.log"}
+{"time":"2025-05-06T00:21:53.722231825Z","level":"INFO","msg":"created new stream","id":"10ieahdr"}
+{"time":"2025-05-06T00:21:53.722935162Z","level":"INFO","msg":"stream: started","id":"10ieahdr"}
+{"time":"2025-05-06T00:21:53.72293926Z","level":"INFO","msg":"writer: Do: started","stream_id":"10ieahdr"}
+{"time":"2025-05-06T00:21:53.722976524Z","level":"INFO","msg":"handler: started","stream_id":"10ieahdr"}
+{"time":"2025-05-06T00:21:53.722999883Z","level":"INFO","msg":"sender: started","stream_id":"10ieahdr"}
+{"time":"2025-05-06T00:21:54.12547262Z","level":"INFO","msg":"Starting system monitor"}

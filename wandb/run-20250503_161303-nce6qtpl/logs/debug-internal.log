@@ -1,0 +1,10 @@
+{"time":"2025-05-03T16:13:04.004619885Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250503_161303-nce6qtpl/logs/debug-core.log"}
+{"time":"2025-05-03T16:13:04.221311692Z","level":"INFO","msg":"created new stream","id":"nce6qtpl"}
+{"time":"2025-05-03T16:13:04.22226406Z","level":"INFO","msg":"stream: started","id":"nce6qtpl"}
+{"time":"2025-05-03T16:13:04.222429566Z","level":"INFO","msg":"handler: started","stream_id":"nce6qtpl"}
+{"time":"2025-05-03T16:13:04.222464048Z","level":"INFO","msg":"writer: Do: started","stream_id":"nce6qtpl"}
+{"time":"2025-05-03T16:13:04.222494409Z","level":"INFO","msg":"sender: started","stream_id":"nce6qtpl"}
+{"time":"2025-05-03T16:13:05.649463151Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-03T16:13:13.880336536Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-03T16:13:13.880706855Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-03T16:13:14.322556232Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}

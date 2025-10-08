@@ -1,0 +1,16 @@
+{"time":"2025-05-03T15:46:35.217432972Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250503_154635-ezfswaeu/logs/debug-core.log"}
+{"time":"2025-05-03T15:46:35.445634606Z","level":"INFO","msg":"created new stream","id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:35.446548765Z","level":"INFO","msg":"stream: started","id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:35.44656275Z","level":"INFO","msg":"writer: Do: started","stream_id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:35.446589663Z","level":"INFO","msg":"handler: started","stream_id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:35.446623367Z","level":"INFO","msg":"sender: started","stream_id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:36.838038436Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-03T15:46:39.482848478Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-03T15:46:39.483177154Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-03T15:46:39.838460185Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-05-03T15:46:39.949970622Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-05-03T15:46:39.962927559Z","level":"INFO","msg":"stream: closing","id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:39.963358201Z","level":"INFO","msg":"handler: closed","stream_id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:39.963419448Z","level":"INFO","msg":"writer: Close: closed","stream_id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:39.963497985Z","level":"INFO","msg":"sender: closed","stream_id":"ezfswaeu"}
+{"time":"2025-05-03T15:46:39.971821274Z","level":"INFO","msg":"stream: closed","id":"ezfswaeu"}

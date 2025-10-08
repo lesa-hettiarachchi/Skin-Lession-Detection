@@ -1,0 +1,16 @@
+{"time":"2025-05-30T07:53:40.667179803Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250530_075340-afpkrk29/logs/debug-core.log"}
+{"time":"2025-05-30T07:53:40.886161919Z","level":"INFO","msg":"created new stream","id":"afpkrk29"}
+{"time":"2025-05-30T07:53:40.886857541Z","level":"INFO","msg":"stream: started","id":"afpkrk29"}
+{"time":"2025-05-30T07:53:40.886860343Z","level":"INFO","msg":"handler: started","stream_id":"afpkrk29"}
+{"time":"2025-05-30T07:53:40.886896325Z","level":"INFO","msg":"sender: started","stream_id":"afpkrk29"}
+{"time":"2025-05-30T07:53:40.886911766Z","level":"INFO","msg":"writer: Do: started","stream_id":"afpkrk29"}
+{"time":"2025-05-30T07:53:42.422774507Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-30T08:05:35.508586372Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-30T08:05:35.509100961Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-30T08:05:36.020684616Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-05-30T08:05:36.156440436Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-05-30T08:05:36.167104732Z","level":"INFO","msg":"stream: closing","id":"afpkrk29"}
+{"time":"2025-05-30T08:05:36.16770888Z","level":"INFO","msg":"handler: closed","stream_id":"afpkrk29"}
+{"time":"2025-05-30T08:05:36.16772662Z","level":"INFO","msg":"writer: Close: closed","stream_id":"afpkrk29"}
+{"time":"2025-05-30T08:05:36.167846033Z","level":"INFO","msg":"sender: closed","stream_id":"afpkrk29"}
+{"time":"2025-05-30T08:05:36.17083026Z","level":"INFO","msg":"stream: closed","id":"afpkrk29"}

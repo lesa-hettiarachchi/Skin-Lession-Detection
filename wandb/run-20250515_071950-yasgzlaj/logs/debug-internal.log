@@ -1,0 +1,16 @@
+{"time":"2025-05-15T07:19:50.101666104Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250515_071950-yasgzlaj/logs/debug-core.log"}
+{"time":"2025-05-15T07:19:50.282726721Z","level":"INFO","msg":"created new stream","id":"yasgzlaj"}
+{"time":"2025-05-15T07:19:50.283418562Z","level":"INFO","msg":"stream: started","id":"yasgzlaj"}
+{"time":"2025-05-15T07:19:50.283429295Z","level":"INFO","msg":"writer: Do: started","stream_id":"yasgzlaj"}
+{"time":"2025-05-15T07:19:50.283460101Z","level":"INFO","msg":"handler: started","stream_id":"yasgzlaj"}
+{"time":"2025-05-15T07:19:50.283488431Z","level":"INFO","msg":"sender: started","stream_id":"yasgzlaj"}
+{"time":"2025-05-15T07:19:50.655405649Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-15T07:24:14.631415388Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-15T07:24:14.631578455Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-15T07:24:15.106021421Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-05-15T07:24:15.254207629Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-05-15T07:24:15.264315714Z","level":"INFO","msg":"stream: closing","id":"yasgzlaj"}
+{"time":"2025-05-15T07:24:15.264586159Z","level":"INFO","msg":"handler: closed","stream_id":"yasgzlaj"}
+{"time":"2025-05-15T07:24:15.264603352Z","level":"INFO","msg":"writer: Close: closed","stream_id":"yasgzlaj"}
+{"time":"2025-05-15T07:24:15.264755611Z","level":"INFO","msg":"sender: closed","stream_id":"yasgzlaj"}
+{"time":"2025-05-15T07:24:15.270003843Z","level":"INFO","msg":"stream: closed","id":"yasgzlaj"}

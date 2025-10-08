@@ -1,0 +1,39 @@
+{
+  "os": "Linux-6.1.123+-x86_64-with-glibc2.35",
+  "python": "CPython 3.11.12",
+  "startedAt": "2025-05-31T10:41:46.909507Z",
+  "program": "Assignment.ipynb",
+  "codePath": "Assignment.ipynb",
+  "email": "lesandulinal@gmail.com",
+  "root": "/content/drive/MyDrive/Deep Learning/CSE3001 Assignment",
+  "host": "bfe1d65a30db",
+  "executable": "/usr/bin/python3",
+  "codePathLocal": "Assignment.ipynb",
+  "colab": "https://colab.research.google.com/notebook#fileId=1ShtvETeLW6QJha8aXiMzsUw6l-LqIiDD",
+  "cpu_count": 1,
+  "cpu_count_logical": 2,
+  "gpu": "Tesla T4",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "120942624768",
+      "used": "46680662016"
+    }
+  },
+  "memory": {
+    "total": "13608370176"
+  },
+  "cpu": {
+    "count": 1,
+    "countLogical": 2
+  },
+  "gpu_nvidia": [
+    {
+      "name": "Tesla T4",
+      "memoryTotal": "16106127360",
+      "cudaCores": 2560,
+      "architecture": "Turing"
+    }
+  ],
+  "cudaVersion": "12.4"
+}

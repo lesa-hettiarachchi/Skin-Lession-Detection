@@ -1,0 +1,16 @@
+{"time":"2025-05-20T14:14:59.955970895Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250520_141459-yopsos64/logs/debug-core.log"}
+{"time":"2025-05-20T14:15:00.165262094Z","level":"INFO","msg":"created new stream","id":"yopsos64"}
+{"time":"2025-05-20T14:15:00.165458553Z","level":"INFO","msg":"stream: started","id":"yopsos64"}
+{"time":"2025-05-20T14:15:00.165933669Z","level":"INFO","msg":"handler: started","stream_id":"yopsos64"}
+{"time":"2025-05-20T14:15:00.166057516Z","level":"INFO","msg":"writer: Do: started","stream_id":"yopsos64"}
+{"time":"2025-05-20T14:15:00.166292274Z","level":"INFO","msg":"sender: started","stream_id":"yopsos64"}
+{"time":"2025-05-20T14:15:01.60030033Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-20T14:35:48.158924193Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-20T14:35:48.159102279Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-05-20T14:35:48.664119113Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-05-20T14:35:48.770955851Z","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-05-20T14:35:48.78491462Z","level":"INFO","msg":"stream: closing","id":"yopsos64"}
+{"time":"2025-05-20T14:35:48.78538809Z","level":"INFO","msg":"handler: closed","stream_id":"yopsos64"}
+{"time":"2025-05-20T14:35:48.785480379Z","level":"INFO","msg":"writer: Close: closed","stream_id":"yopsos64"}
+{"time":"2025-05-20T14:35:48.785792695Z","level":"INFO","msg":"sender: closed","stream_id":"yopsos64"}
+{"time":"2025-05-20T14:35:48.788309184Z","level":"INFO","msg":"stream: closed","id":"yopsos64"}

@@ -1,0 +1,43 @@
+2025-05-31 11:33:31,870 INFO    MainThread:366 [wandb_init.py:setup_run_log_directory():662] Logging user logs to /content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250531_113331-h5rx9p15/logs/debug.log
+2025-05-31 11:33:31,872 INFO    MainThread:366 [wandb_init.py:setup_run_log_directory():663] Logging internal logs to /content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250531_113331-h5rx9p15/logs/debug-internal.log
+2025-05-31 11:33:31,873 INFO    MainThread:366 [wandb_init.py:monkeypatch_ipython():581] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7ce850c6e610>
+2025-05-31 11:33:31,874 INFO    MainThread:366 [wandb_init.py:init():781] calling init triggers
+2025-05-31 11:33:31,874 INFO    MainThread:366 [wandb_init.py:init():786] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-05-31 11:33:31,874 INFO    MainThread:366 [wandb_init.py:init():809] starting backend
+2025-05-31 11:33:31,874 INFO    MainThread:366 [wandb_init.py:init():813] sending inform_init request
+2025-05-31 11:33:31,877 INFO    MainThread:366 [backend.py:_multiprocessing_setup():101] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2025-05-31 11:33:31,878 INFO    MainThread:366 [wandb_init.py:init():823] backend started and connected
+2025-05-31 11:33:31,897 INFO    MainThread:366 [wandb_run.py:_label_probe_notebook():1267] probe notebook
+2025-05-31 11:33:34,292 INFO    MainThread:366 [wandb_init.py:init():915] updated telemetry
+2025-05-31 11:33:34,295 INFO    MainThread:366 [wandb_init.py:init():939] communicating run to backend with 90.0 second timeout
+2025-05-31 11:33:34,429 WARNING MainThread:366 [wandb_init.py:init():1534] [no run ID] interrupted
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_init.py", line 1530, in init
+    return wi.init(run_settings, run_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_init.py", line 965, in init
+    result = wait_with_progress(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/mailbox/wait_with_progress.py", line 24, in wait_with_progress
+    return wait_all_with_progress(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/mailbox/wait_with_progress.py", line 70, in wait_all_with_progress
+    return _wait_handles(handle_list, timeout=progress_after)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/mailbox/wait_with_progress.py", line 110, in _wait_handles
+    results.append(handle.wait_or(timeout=remaining_timeout))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/mailbox/mailbox_handle.py", line 122, in wait_or
+    return self._fn(self._handle.wait_or(timeout=timeout))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/mailbox/response_handle.py", line 88, in wait_or
+    if not self._event.wait(timeout=timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/threading.py", line 629, in wait
+    signaled = self._cond.wait(timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/threading.py", line 331, in wait
+    gotit = waiter.acquire(True, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

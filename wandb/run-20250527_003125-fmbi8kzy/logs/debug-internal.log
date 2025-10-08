@@ -1,0 +1,11 @@
+{"time":"2025-05-27T00:31:25.273534721Z","level":"INFO","msg":"stream: starting","core version":"0.19.9","symlink path":"/content/drive/MyDrive/Deep Learning/CSE3001 Assignment/wandb/run-20250527_003125-fmbi8kzy/logs/debug-core.log"}
+{"time":"2025-05-27T00:31:25.611156675Z","level":"INFO","msg":"created new stream","id":"fmbi8kzy"}
+{"time":"2025-05-27T00:31:25.611817177Z","level":"INFO","msg":"stream: started","id":"fmbi8kzy"}
+{"time":"2025-05-27T00:31:25.611890186Z","level":"INFO","msg":"writer: Do: started","stream_id":"fmbi8kzy"}
+{"time":"2025-05-27T00:31:25.611913297Z","level":"INFO","msg":"handler: started","stream_id":"fmbi8kzy"}
+{"time":"2025-05-27T00:31:25.611935499Z","level":"INFO","msg":"sender: started","stream_id":"fmbi8kzy"}
+{"time":"2025-05-27T00:31:25.901740852Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-05-27T00:31:36.241681509Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-05-27T00:31:37.354684361Z","level":"INFO","msg":"stream: closing","id":"fmbi8kzy"}
+{"time":"2025-05-27T00:31:37.354758978Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-05-27T00:31:37.354852541Z","level":"INFO","msg":"Stopped system monitor"}
